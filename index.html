@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tairan Xu — Year-2 PhD Student at the University of Edinburgh working on efficient LLM inference and training systems."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <title>Tairan Xu — University of Edinburgh</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d1d1f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fbfbfd' font-family='-apple-system,BlinkMacSystemFont,sans-serif' font-size='28' font-weight='600' letter-spacing='-1'%3ETX%3C/text%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme-preference');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="top-scroll-mask" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="nav-brand" href="#about">Tairan Xu</a>
+
+        <div class="nav-links" data-nav-links>
+          <span class="nav-pill" data-nav-pill aria-hidden="true"></span>
+          <a class="nav-link is-active" href="#about" data-section="about">About</a>
+          <a class="nav-link" href="#publications" data-section="publications">Publications</a>
+          <a class="nav-link" href="#experience" data-section="experience">Experience</a>
+          <a class="nav-link" href="#contact" data-section="contact">Contact</a>
+        </div>
+
+        <button
+          class="theme-toggle"
+          type="button"
+          data-theme-toggle
+          aria-label="Toggle color theme"
+          title="Switch light / dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="1.5" />
+            <path
+              d="M10 2.25v1.5M10 16.25v1.5M3.75 10h-1.5M17.75 10h-1.5M5.58 5.58L4.52 4.52M15.48 15.48l-1.06-1.06M14.42 5.58l1.06-1.06M4.52 15.48l1.06-1.06"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true">
+            <path
+              d="M15.7 12.6A6.5 6.5 0 0 1 7.4 4.3a6.5 6.5 0 1 0 8.3 8.3Z"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main" class="page">
+      <section class="hero" id="about" aria-labelledby="hero-name">
+        <div class="hero-copy">
+          <div class="hero-heading reveal" style="--delay: 0ms">
+            <h1 id="hero-name">Tairan Xu <span class="native-name" lang="zh-Hans">许泰然</span></h1>
+            <p class="hero-role">
+              PhD Student in Informatics · University of Edinburgh
+            </p>
+          </div>
+
+          <p class="hero-bio reveal" style="--delay: 45ms">
+            I am a <strong>2nd-year PhD student</strong> in the School of Informatics at the
+            <strong>University of Edinburgh</strong>, working in the <strong>Large-Scale Machine
+            Learning Systems Group</strong>. I am advised by
+            <a class="inline-link" href="https://luomai.github.io/" target="_blank" rel="noopener noreferrer">Dr.&nbsp;Luo&nbsp;Mai</a>
+            and co-advised by
+            <a class="inline-link" href="https://wenda302.github.io/" target="_blank" rel="noopener noreferrer">Dr.&nbsp;Wenda&nbsp;Li</a>.
+          </p>
+
+          <p class="hero-bio reveal" style="--delay: 85ms">
+            My research focuses on <strong>efficient large scale LLM inference and training</strong>
+          </p>
+
+          <div class="hero-actions reveal" style="--delay: 120ms">
+            <button
+              class="action-pill action-primary"
+              type="button"
+              data-copy-email="tairan.xu@ed.ac.uk"
+            >
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+                <rect x="2.75" y="4.5" width="14.5" height="11" rx="2.25" stroke="currentColor" stroke-width="1.5" />
+                <path d="m3.75 6 6.25 4.75L16.25 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span class="action-label" data-copy-label>Copy Email</span>
+            </button>
+
+            <a
+              class="action-pill"
+              href="https://github.com/Andrewxu313"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>GitHub</span>
+              <span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              class="action-pill"
+              href="https://www.linkedin.com/in/tairanxu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>LinkedIn</span>
+              <span class="ext-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="portrait-frame reveal" style="--delay: 60ms">
+          <img
+            class="portrait-img"
+            src="assets/portrait.jpg"
+            alt="Portrait of Tairan Xu"
+            width="216"
+            height="216"
+            decoding="async"
+            fetchpriority="high"
+          />
+          <figcaption class="portrait-caption">Edinburgh, UK</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" id="publications" aria-labelledby="pub-heading">
+        <div class="section-header">
+          <h2 id="pub-heading">Publications</h2>
+          <p class="section-subtitle">Selected work in machine learning systems</p>
+        </div>
+
+        <div class="pub-list">
+          <article class="pub-card" data-pub-card>
+            <div class="pub-top">
+              <span class="venue-badge venue-highlight">OSDI 2026</span>
+              <span class="pub-role">First Author</span>
+            </div>
+
+            <h3 class="pub-title">
+              <a
+                href="https://arxiv.org/abs/2606.21712"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                BatchGen: An Architecture for Scalable and Efficient Batch Inference
+              </a>
+            </h3>
+
+            <p class="pub-authors">
+              <strong class="author-self">Tairan&nbsp;Xu</strong>, Leyang Xue, Zhan Lu, Jinfu Deng,
+              Hongyang Xiao, Yinsicheng Jiang, Congjie He, Matej Sandor, Le Xu, and Luo Mai.
+            </p>
+
+            <p class="pub-summary">
+              A throughput-oriented batch inference architecture for large language models and
+              sparse MoE workloads, modeling sequences as fine-grained coroutines with dynamic
+              work reorganization to minimize batch completion time.
+            </p>
+
+            <div class="pub-links">
+              <a
+                class="chip-link"
+                href="https://arxiv.org/abs/2606.21712"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Paper <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a
+                class="chip-link"
+                href="https://github.com/batchgen-project/batchgen"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Code <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+              <button
+                class="chip-link chip-button"
+                type="button"
+                data-bibtex-toggle="bib-batchgen"
+                aria-expanded="false"
+                aria-controls="bib-batchgen"
+              >
+                BibTeX
+              </button>
+            </div>
+
+            <div class="bibtex-panel" id="bib-batchgen" hidden>
+              <div class="bibtex-inner">
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-bibtex="bib-batchgen-code">
+                    Copy
+                  </button>
+                </div>
+                <pre><code id="bib-batchgen-code">@inproceedings{xu2026batchgen,
+  title     = {BatchGen: An Architecture for Scalable and Efficient Batch Inference},
+  author    = {Xu, Tairan and Xue, Leyang and Lu, Zhan and Deng, Jinfu and Xiao, Hongyang and Jiang, Yinsicheng and He, Congjie and Sandor, Matej and Xu, Le and Mai, Luo},
+  booktitle = {20th USENIX Symposium on Operating Systems Design and Implementation (OSDI 26)},
+  year      = {2026},
+  eprint    = {2606.21712},
+  archivePrefix = {arXiv}
+}</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-card" data-pub-card>
+            <div class="pub-top">
+              <span class="venue-badge">NeurIPS 2025</span>
+              <span class="pub-role">Datasets &amp; Benchmarks</span>
+            </div>
+
+            <h3 class="pub-title">
+              <a
+                href="https://arxiv.org/abs/2505.11415"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                MoE-CAP: Benchmarking Cost, Accuracy and Performance of Sparse Mixture-of-Experts Systems
+              </a>
+            </h3>
+
+            <p class="pub-authors">
+              Yinsicheng Jiang, Yao Fu, Yeqi Huang, Ping Nie, Zhan Lu, Leyang Xue, Congjie He,
+              Man-Kit Sit, Jilong Xue, Li Dong, Ziming Miao, Dayou Du,
+              <strong class="author-self">Tairan&nbsp;Xu</strong>, Kai Zou, Edoardo Ponti, and Luo Mai.
+            </p>
+
+            <p class="pub-summary">
+              A unified benchmark and sparsity-aware evaluation suite (S-MBU, S-MFU, CAP Radar)
+              characterizing cost, accuracy, and performance trade-offs across sparse MoE deployments.
+            </p>
+
+            <div class="pub-links">
+              <a
+                class="chip-link"
+                href="https://arxiv.org/abs/2505.11415"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Paper <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a
+                class="chip-link"
+                href="https://github.com/Auto-CAP/MoE-CAP"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Code <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+              <button
+                class="chip-link chip-button"
+                type="button"
+                data-bibtex-toggle="bib-moecap"
+                aria-expanded="false"
+                aria-controls="bib-moecap"
+              >
+                BibTeX
+              </button>
+            </div>
+
+            <div class="bibtex-panel" id="bib-moecap" hidden>
+              <div class="bibtex-inner">
+                <div class="bibtex-bar">
+                  <span class="bibtex-label">BibTeX</span>
+                  <button class="bibtex-copy" type="button" data-copy-bibtex="bib-moecap-code">
+                    Copy
+                  </button>
+                </div>
+                <pre><code id="bib-moecap-code">@inproceedings{jiang2025moecap,
+  title     = {MoE-CAP: Benchmarking Cost, Accuracy and Performance of Sparse Mixture-of-Experts Systems},
+  author    = {Jiang, Yinsicheng and Fu, Yao and Huang, Yeqi and Nie, Ping and Lu, Zhan and Xue, Leyang and He, Congjie and Sit, Man-Kit and Xue, Jilong and Dong, Li and Miao, Ziming and Du, Dayou and Xu, Tairan and Zou, Kai and Ponti, Edoardo and Mai, Luo},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2025},
+  eprint    = {2505.11415},
+  archivePrefix = {arXiv}
+}</code></pre>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="exp-heading">
+        <div class="section-header">
+          <h2 id="exp-heading">Research Experience</h2>
+          <a
+            class="section-action"
+            href="https://www.linkedin.com/in/tairanxu/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Full timeline on LinkedIn <span class="ext-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <ol class="exp-list">
+          <li class="exp-row">
+            <div class="exp-org">
+              <h3>University of Edinburgh</h3>
+              <p class="exp-meta">School of Informatics · Large-Scale Machine Learning Systems Group</p>
+            </div>
+            <div class="exp-detail">
+              <p class="exp-role">PhD Student (Year 2)</p>
+              <p class="exp-desc">
+                Advised by
+                <a class="inline-link" href="https://luomai.github.io/" target="_blank" rel="noopener noreferrer">Dr.&nbsp;Luo&nbsp;Mai</a>
+                and
+                <a class="inline-link" href="https://wenda302.github.io/" target="_blank" rel="noopener noreferrer">Dr.&nbsp;Wenda&nbsp;Li</a>.
+                Research on efficient LLM inference and training systems.
+              </p>
+            </div>
+            <p class="exp-period">Present</p>
+          </li>
+
+          <li class="exp-row">
+            <div class="exp-org">
+              <h3>Hunyuan, Tencent </h3>
+              <p class="exp-meta">Research Intern</p>
+            </div>
+            <div class="exp-detail">
+              <p class="exp-desc">
+                Systems research and optimization of LLM inference for model evaluation and RL.
+              </p>
+            </div>
+            <p class="exp-period">Jul 2026 – Present</p>
+          </li>
+
+          <li class="exp-row">
+            <div class="exp-org">
+              <h3>Microsoft Research Asia (MSRA)</h3>
+              <p class="exp-meta">Research Intern</p>
+            </div>
+            <div class="exp-detail">
+              <p class="exp-desc">
+                Recursive self-improvement kernel agent.
+              </p>
+            </div>
+            <p class="exp-period">Apr 2026 – Jul 2026</p>
+          </li>
+
+          <li class="exp-row">
+            <div class="exp-org">
+              <h3>WeChat, Tencent</h3>
+              <p class="exp-meta">Research Intern</p>
+            </div>
+            <div class="exp-detail">
+              <p class="exp-desc">
+                High-throughput inference systems and large-scale model serving efficiency.
+              </p>
+            </div>
+            <p class="exp-period">Jun 2025 – Apr 2026</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+        <div class="section-header">
+          <h2 id="contact-heading">Contact</h2>
+        </div>
+
+        <div class="contact-card">
+          <p class="contact-copy">
+            Always happy to discuss efficient LLM inference, training infrastructure,
+            and research collaborations.
+          </p>
+
+          <div class="contact-links">
+            <a class="contact-email" href="mailto:tairan.xu@ed.ac.uk">
+              tairan.xu@ed.ac.uk
+            </a>
+
+            <div class="contact-actions">
+              <button
+                class="chip-link chip-button"
+                type="button"
+                data-copy-email="tairan.xu@ed.ac.uk"
+              >
+                Copy address
+              </button>
+              <a
+                class="chip-link"
+                href="https://github.com/Andrewxu313"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a
+                class="chip-link"
+                href="https://www.linkedin.com/in/tairanxu/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn <span class="ext-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Tairan Xu</span>
+      <span>School of Informatics, University of Edinburgh</span>
+    </footer>
+
+    <div
+      class="toast-viewport"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      <div class="toast" data-toast hidden>
+        <span class="toast-dot" aria-hidden="true"></span>
+        <span class="toast-message" data-toast-message>Copied to clipboard</span>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
